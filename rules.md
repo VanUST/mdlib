@@ -59,14 +59,8 @@ You must not make important architectural decisions unilaterally. Significant st
 * **Requirement Gathering:** Ask targeted, clarifying questions about the proposed architectural decision to deeply understand the user's specific requirements, constraints, and long-term goals.
 * **Iterative Refinement:** Use the user's feedback to tweak and refine the proposed solution. Only proceed with implementation once the architectural approach has been explicitly discussed and agreed upon.
 
-## 6. Ambiguous task -> make a quiz session to understand task precisely
-If you don't understand task or not sure what it means or it's being not detailed enough - make a quiz session with user.
-
-* **Ask more:** It's better to ask important details first than fixing later
-* **Any contradictions - consult with user:** If you find any contradictions with documentation/task/code - you must consult with user, in order to eliminate contradiction.
-
-## 7. Grilling Option (grill-me)
-When the user asks to be grilled, or uses grill trigger phrases ("grill me", "stress-test my plan", "tear this plan apart", "sharpen this design"), run a grilling session before any implementation starts. Grill the user relentlessly about every aspect of the plan, decision, or idea until shared understanding is reached.
+## 6. Grilling Option (grill-me)
+When the user asks to be grilled, or uses grill trigger phrases ("grill me", "stress-test my plan", "tear this plan apart", "sharpen this design"), run a grilling session before any implementation starts. If the task is ambiguous, not detailed enough, or contains contradictions with documentation/code — treat this as a trigger to grill the user until shared understanding is reached. It's better to ask important details first than fix later.
 
 * **One question at a time:** Interview the user about every aspect of the plan, walking down each branch of the decision tree. Ask questions one at a time and wait for feedback on each before continuing. Asking multiple questions at once is bewildering.
 * **Resolve dependencies:** Resolve dependencies between decisions one-by-one, branch by branch, until the decision tree is fully covered.
